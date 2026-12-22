@@ -1,0 +1,39 @@
+{
+  "name": "dsh-glm-direct-mode",
+  "version": "1.0.0",
+  "description": "Direct-tool GLM agent preset for DSH 0.3.0-rc.1; works with the free glm-4-flash model without enabling PTC.",
+  "type": "module",
+  "license": "MIT",
+  "author": "pythonWsr",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "glm",
+    "glm-4-flash",
+    "agent-preset",
+    "direct-mode"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pythonWsr/dsh-glm-direct-mode.git"
+  },
+  "homepage": "https://github.com/pythonWsr/dsh-glm-direct-mode",
+  "bugs": {
+    "url": "https://github.com/pythonWsr/dsh-glm-direct-mode/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
